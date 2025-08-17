@@ -15,10 +15,10 @@ func NewLdapInector(url, username) *LdapInjector {
 }
 
 func (li *LdapInjector) TestPass(password) (bool, error) {
-	payload := fmt.Sprint(``)
+	payload := fmt.Sprint(`{email":"%smin","password":"%smin}`, li.Username, password)
 
 }
 
 func main() {
-	c := NewLdapInector("https://0a9e008304bb623381a9204800d200a9.web-security-academy.net", "admin")
+	c := NewLdapInector("https://juice-shop.herokuapp.com/#/login", "admin")
 }
